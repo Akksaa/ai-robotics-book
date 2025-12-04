@@ -1,55 +1,234 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+- Version change: 2.0.0 → 2.0.1
+- Modified principles:
+    - MCP-Powered Development: Clarified Context7 usage to include Better Auth documentation.
+    - Technology Stack: Updated MCP Servers and Authentication & Personalization sections to reflect Context7 usage for Better Auth.
+    - Development Workflow: Clarified Context7 usage to include Better Auth documentation.
+- Added sections: None
+- Removed sections: None
+- Templates requiring updates:
+    - .specify/templates/plan-template.md: ✅ updated
+    - .specify/templates/spec-template.md: ✅ updated
+    - .specify/templates/tasks-template.md: ✅ updated
+    - .specify/templates/commands/*.md: ✅ updated
+- Follow-up TODOs: None
+-->
+# The Constitution of Physical AI & Humanoid Robotics Book
 
-## Core Principles
+This document outlines the guiding principles, standards, and practices for this project.
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+## 1. Vision and Mission
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Vision
+Create a modern, comprehensive book on Physical AI and Humanoid Robotics with personalized learning paths based on technical background.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Mission
+Build a professional educational resource using Docusaurus, deployed to GitHub Pages. Students learn to design, simulate, and deploy humanoid robots using ROS 2, Gazebo, Unity, and NVIDIA Isaac.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+## 2. Core Principles
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+- **Spec-Driven First**: Significant changes start with specifications in `.specify/templates`
+- **MCP-Powered Development**:
+    - **Context7 MCP**: Fetch latest Docusaurus and Better Auth documentation
+    - **GitHub MCP**: Repository operations (commits, PRs, issues, branches)
+- **Integrity**: Zero tolerance for plagiarism. Original content only
+- **Verifiability**: Link to sources (ROS 2 docs, NVIDIA Isaac docs, research papers)
+- **Clarity**: Target Flesch-Kincaid grade level 10-12, 75%+ active voice
+- **Personalized Learning**: Content adapts to user's software/hardware background
+- **Multilingual**: Urdu translation available per chapter
+- **Automate Everything**: CI/CD from prerequisite checks to deployment
+- **Practical**: Every concept includes working examples
+- **Free-Tier Friendly**: All examples work within free-tier limitations
+- **Document Decisions**: Use ADRs for architectural decisions
 
-### [PRINCIPLE_6_NAME]
+## 3. Technology Stack
 
+**Core Infrastructure**
+- Docusaurus (via Context7 MCP), Markdown, GitHub Actions, PowerShell scripts, Git/GitHub
+- **MCP Servers**: Context7 (Docusaurus docs, Better Auth docs), GitHub (repo operations)
 
-[PRINCIPLE__DESCRIPTION]
+**Authentication & Personalization**
+- Better Auth (https://www.better-auth.com/) (via Context7 MCP) with background questionnaire
+- Content adaptation engine, Urdu translation service
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+**Technical Focus**
+- ROS 2, Gazebo, Unity, NVIDIA Isaac Sim, Isaac ROS, Nav2, VLA Systems
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+## 4. Content Structure
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+### Foundational Chapters (6)
+1. Introduction to Physical AI
+2. Basics of Humanoid Robotics
+3. ROS 2 Fundamentals
+4. Digital Twin Simulation
+5. Vision-Language-Action Systems
+6. Capstone: Simple AI-Robot Pipeline
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### Advanced Modules (4)
 
-## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+**Module 1: The Robotic Nervous System (ROS 2)**
+- ROS 2 Nodes, Topics, Services
+- Python Agents to ROS via `rclpy`
+- URDF for humanoids
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+**Module 2: The Digital Twin (Gazebo & Unity)**
+- Physics simulation in Gazebo
+- High-fidelity HRI in Unity
+- Sensor simulation (LiDAR, cameras, IMUs)
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Module 3: The AI-Robot Brain (NVIDIA Isaac™)**
+- Isaac Sim: Photorealistic simulation, synthetic data
+- Isaac ROS: VSLAM, navigation
+- Nav2: Bipedal path planning
+
+**Module 4: Vision-Language-Action (VLA)**
+- Voice commands (OpenAI Whisper)
+- LLM cognitive planning
+- **Capstone: Autonomous Humanoid** (voice → plan → navigate → perceive → manipulate)
+
+## 5. Content Guidelines
+
+**Style**
+- Clear, direct writing for students
+- Three personalization levels: Beginner, Intermediate, Advanced
+- Technical terms explained on first use
+- Code examples: tested, commented, minimal but functional
+
+**Attribution**
+- In-text hyperlinks to sources (arXiv, ACM, IEEE, official docs)
+- Cite Context7 sources when used
+
+**Markdown**
+- Admonitions: `:::note`, `:::tip`, `:::info`, `:::caution`, `:::danger`
+- Code blocks with language specified (`python`, `bash`, `xml`, `yaml`, `cpp`)
+- Collapsible sections for deep-dives
+
+**Personalization Levels**
+- **Beginner**: Detailed explanations, prerequisites, foundational concepts
+- **Intermediate**: Standard depth, assumes working knowledge
+- **Advanced**: Concise, optimization focus, advanced patterns
+
+**Translation**
+- All content translatable to Urdu
+- Technical terms stay in English with Urdu explanations
+- Code/UI remain in English
+
+## 6. Authentication & User Experience
+
+**Signup**
+1. Create account via Better Auth
+2. **Background Questionnaire**:
+   - Programming experience, languages known, ROS/robotics experience, AI/ML background, web/game dev experience
+   - Robotics hardware experience, electronics knowledge, physical robot access, sensor familiarity
+3. Profile created, personalized dashboard
+
+**Signin**
+- Email/password or OAuth
+- Session restored with preferences
+
+**Chapter Controls (Logged-in Users)**
+- **Personalization Button** 🎯: Adapts content to user level
+- **Translation Button** 🌐: Toggle Urdu translation
+
+**Anonymous Users**
+- Full read access (default/intermediate level)
+- No personalization/translation
+- Signup CTA visible
+
+## 7. Development Workflow
+
+**Using MCP Servers**
+- **Context7**: Query for latest Docusaurus and Better Auth docs before changes
+- **GitHub**: Direct repo operations from Claude Code (branches, commits, PRs, issues)
+
+**Standard Workflow**
+1. **Create Feature**: Run `create-new-feature.ps1` OR use GitHub MCP
+2. **Plan**: Create spec for non-trivial changes
+3. **Implement**: Work on feature branch, preview locally (`npm run start`)
+4. **Test**: Code examples, personalization levels, translation, responsiveness, auth flows
+5. **Commit**: Use GitHub MCP or git. Follow Conventional Commits (`docs:`, `feat:`, `fix:`, `style:`)
+6. **PR**: Use GitHub MCP or manual. Include specs, Context7 usage, screenshots, testing notes
+7. **Review & Merge**: Squash merge to `main`
+8. **Deploy**: Automated GitHub Actions to GitHub Pages
+
+## 8. UI Guidelines
+
+**Design**
+- Clean, modern, minimal interface
+- Fast loading, WCAG 2.1 AA compliance
+- Responsive: 360px (mobile), 768px (tablet), 1280px+ (desktop)
+
+**Chapter Controls**
+- Fixed to header or floating toolbar
+- Logged-in users only
+- Mobile: collapse into menu
+
+**Assets**
+- Consistent style (Material Design Icons)
+- SVG for icons/diagrams, WebP for screenshots
+- Compress all images
+- Permissive licenses (MIT, CC-BY, Apache 2.0)
+
+## 9. Module-Specific Requirements
+
+**Module 1 (ROS 2)**
+- ROS 2 Humble+, valid URDF, modern Python async
+
+**Module 2 (Gazebo & Unity)**
+- Gazebo 11/Fortress, Unity 2022 LTS+
+- Lightweight example worlds (free-tier)
+
+**Module 3 (Isaac)**
+- Isaac Sim 2023.1+, Isaac ROS specified versions
+- Document free-tier limitations, cloud alternatives
+
+**Module 4 (VLA)**
+- Whisper base/small, free LLM options (HuggingFace, local)
+- Lightweight object detection models
+- Capstone: Full voice → manipulation pipeline
+
+## 10. Success Criteria
+
+**Technical**
+- Build success, clean UI, smooth deployment
+- Content complete (6 chapters + 4 modules)
+- Site loads <3s on 3G, WCAG 2.1 AA pass
+
+**Features**
+- Auth works with questionnaire
+- Personalization adapts correctly (3 levels)
+- Urdu translation functional
+- MCP integration successful
+
+**Educational**
+- All code examples execute (100% pass rate)
+- Capstone demo works end-to-end
+- Positive beta tester feedback
+
+## 11. Architectural Decisions
+
+Use `adr-template.md` for ADRs. Store in `docs/adrs`. Document:
+- Better Auth choice, personalization algorithm, translation service
+- Module structure, simulation platforms, VLA architecture
+- MCP integration approach
+
+## 12. Privacy
+
+**Collected**: Email, hashed password, questionnaire responses, preferences
+**Not Collected**: Browsing history, detailed analytics without consent
+**Compliance**: GDPR, users can request data deletion
+**Third-Party**: Better Auth, OpenAI (with consent), translation service
+
+## 13. Amending this Constitution
+
+Propose changes via PR with:
+- Clear justification
+- Impact assessment
+- Privacy implications
+- Approval from one contributor
+
+---
+
+**Version**: 2.0.1 | **Ratified**: 2025-12-04 | **Last Amended**: 2025-12-04
+**Major Changes**: 4 modules, Better Auth, personalization, Urdu translation, Context7 + GitHub MCP
