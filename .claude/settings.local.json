@@ -3,7 +3,9 @@
     "allow": [
       "mcp__context7__get-library-docs",
       "Bash(git --version)",
-      "Bash(git rev-parse:*)"
+      "Bash(git rev-parse:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)"
     ],
     "deny": [],
     "ask": []
