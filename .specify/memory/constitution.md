@@ -1,10 +1,13 @@
 <!--
 Sync Impact Report:
-- Version change: 2.0.0 → 2.0.1
+- Version change: 2.0.1 → 2.0.2
 - Modified principles:
     - MCP-Powered Development: Clarified Context7 usage to include Better Auth documentation.
     - Technology Stack: Updated MCP Servers and Authentication & Personalization sections to reflect Context7 usage for Better Auth.
     - Development Workflow: Clarified Context7 usage to include Better Auth documentation.
+    - Educational Success Criteria: Refined "Positive beta tester feedback" to be a measurable metric.
+    - Core Principles: Added "Application Security" principle.
+    - Core Principles: Clarified "Automate Everything" principle with a scope and target.
 - Added sections: None
 - Removed sections: None
 - Templates requiring updates:
@@ -34,10 +37,11 @@ Build a professional educational resource using Docusaurus, deployed to GitHub P
     - **GitHub MCP**: Repository operations (commits, PRs, issues, branches)
 - **Integrity**: Zero tolerance for plagiarism. Original content only
 - **Verifiability**: Link to sources (ROS 2 docs, NVIDIA Isaac docs, research papers)
+- **Application Security**: Implement secure coding practices (e.g., input validation, output encoding) and conduct regular security assessments (e.g., dependency scanning, code audits) for critical components.
 - **Clarity**: Target Flesch-Kincaid grade level 10-12, 75%+ active voice
 - **Personalized Learning**: Content adapts to user's software/hardware background
 - **Multilingual**: Urdu translation available per chapter
-- **Automate Everything**: CI/CD from prerequisite checks to deployment
+- **Automate Everything**: Strive for comprehensive automation in CI/CD, encompassing prerequisite checks, build, test, and deployment stages. Prioritize automation for critical paths and repetitive tasks, with a goal to automate 90% of manual processes by project completion.
 - **Practical**: Every concept includes working examples
 - **Free-Tier Friendly**: All examples work within free-tier limitations
 - **Document Decisions**: Use ADRs for architectural decisions
@@ -179,7 +183,7 @@ Build a professional educational resource using Docusaurus, deployed to GitHub P
 - Gazebo 11/Fortress, Unity 2022 LTS+
 - Lightweight example worlds (free-tier)
 
-**Module 3 (Isaac)**
+**Module 3: The AI-Robot Brain (NVIDIA Isaac™)**
 - Isaac Sim 2023.1+, Isaac ROS specified versions
 - Document free-tier limitations, cloud alternatives
 
@@ -204,7 +208,7 @@ Build a professional educational resource using Docusaurus, deployed to GitHub P
 **Educational**
 - All code examples execute (100% pass rate)
 - Capstone demo works end-to-end
-- Positive beta tester feedback
+- Achieve an average satisfaction score of 4.0/5.0 or higher from beta testers on post-testing surveys
 
 ## 11. Architectural Decisions
 
@@ -230,5 +234,6 @@ Propose changes via PR with:
 
 ---
 
-**Version**: 2.0.1 | **Ratified**: 2025-12-04 | **Last Amended**: 2025-12-04
+**Version**: 2.0.2 | **Ratified**: 2025-12-04 | **Last Amended**: 2025-12-04
 **Major Changes**: 4 modules, Better Auth, personalization, Urdu translation, Context7 + GitHub MCP
+**Minor Changes**: Added Application Security principle, refined Automate Everything principle, refined Educational Success Criteria for beta tester feedback.

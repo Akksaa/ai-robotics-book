@@ -1,7 +1,9 @@
 {
   "permissions": {
     "allow": [
-      "mcp__context7__get-library-docs"
+      "mcp__context7__get-library-docs",
+      "Bash(git --version)",
+      "Bash(git rev-parse:*)"
     ],
     "deny": [],
     "ask": []
